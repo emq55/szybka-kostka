@@ -1,0 +1,14 @@
+# logi
+logs/
+*.log
+
+# uploady (opcjonalnie - zazwyczaj nie wrzuca się zdjęć użytkowników)
+uploads/products/
+
+# system / IDE
+.vscode/
+.idea/
+.DS_Store
+
+# cache
+*.tmp
